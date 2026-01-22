@@ -1,0 +1,17 @@
+# Virtual Environment
+Lib/
+Scripts/
+__pycache__/
+*.pyc
+
+# Dataset (Huge folder)
+aslsigndataset/
+
+# Logs
+Logs/
+
+# Checkpoints
+.ipynb_checkpoints/
+
+# Model Weights (Large file, optionally ignored, but kept if user wants to push trained model under limit)
+# keeping it for now as 50MB is fine for GitHub (limit is 100MB)
